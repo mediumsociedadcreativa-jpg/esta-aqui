@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>¡Santa está aquí!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Pantalla de inicio: portada y botón comenzar -->
+  <div id="pantalla-inicio">
+    <img src="imagenes/escena0.webp" alt="Portada" id="img-portada">
+    <button id="btn-comenzar" type="button" onclick="comenzar()">
+      <img src="imagenes/boton-comenzar.webp" alt="Comenzar">
+    </button>
+  </div>
+
+  <!-- Visor de la historia: dos pares de ojos sobre fondo negro puro -->
+  <div id="visor" class="oculto">
+    <div id="lienzo">
+      <!-- Hermana mayor (ojos café claro) -->
+      <div id="visor-mayor" class="visor-ojos">
+        <div id="tira-mayor" class="tira-sprites"></div>
+      </div>
+
+      <!-- Hermana menor (ojos verde aceituna) -->
+      <div id="visor-menor" class="visor-ojos">
+        <div id="tira-menor" class="tira-sprites"></div>
+      </div>
+
+      <!-- Escena final de créditos y botones: Libros, Volver a reproducir y Radio -->
+      <div id="pantalla-final" class="pantalla-final oculto">
+        <img id="img-escena-final" class="escena-final-img" alt="Créditos">
+        
+        <div class="botones-finales">
+          <!-- Enlace al menú de otros cuentos -->
+          <a id="btn-libros" class="btn-final" href="../index.html" aria-label="Libros">
+            <img id="img-boton-libros" src="imagenes/boton-libros.png" alt="Libros">
+          </a>
+
+          <!-- Botón para volver a comenzar el cuento -->
+          <button id="btn-reproducir" class="btn-final" type="button" onclick="volverAReproducir()" aria-label="Volver a reproducir">
+            <img id="img-boton-reproducir" src="imagenes/boton-reproducir.png" alt="Volver a reproducir">
+          </button>
+
+          <!-- Botón interactivo del radio musical -->
+          <button id="btn-radio" class="btn-final" type="button" onclick="alternarRadio()" aria-label="Radio">
+            <img id="img-boton-radio" src="imagenes/boton-radio.png" alt="Radio">
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
